@@ -2020,13 +2020,13 @@ updatePill();
   const ctx = cv.getContext('2d');
   const NODES = [['ds','Data science',0],
     ['eng','Data engineering',1],['ml','Machine learning',1],['bi','BI & dataviz',1],['db','Bases de données',1],['sante','IA en santé',1],
-    ['py','Python',2],['pandas','Pandas',2],['api','API REST',2],['skl','scikit-learn',2],['gb','Gradient Boosting',2],['dl','Deep learning',2],['vis','Vision',2],
+    ['py','Python',2],['pandas','Pandas',2],['api','API REST',2],['skl','scikit-learn',2],['gb','Gradient Boosting',2],['dl','Deep learning',2],
     ['pbi','Power BI',2],['dax','DAX',2],['sql','SQL',2],['mongo','MongoDB',2],['neo','Neo4j',2],['onto','Ontologies',2],['clin','Données cliniques',2],
     ['orange','Orange',3],['falcon','Falcon',3],['esenca','ESENCA',3],['bcn','Airbnb BCN',3],['off','Open Food Facts',3],['ontothy','OntoThyroid',3],['vision','Seringues',3],['urg','Urgences CHU',3]];
   const EDGES = [['ds','eng'],['ds','ml'],['ds','bi'],['ds','db'],['ds','sante'],
-    ['eng','py'],['eng','pandas'],['eng','api'],['ml','skl'],['ml','gb'],['ml','dl'],['ml','vis'],['bi','pbi'],['bi','dax'],['db','sql'],['db','mongo'],['db','neo'],['sante','onto'],['sante','clin'],
-    ['orange','api'],['orange','pandas'],['falcon','ml'],['falcon','pbi'],['esenca','pbi'],['esenca','sql'],['bcn','gb'],['bcn','skl'],['off','api'],['off','mongo'],['ontothy','onto'],['ontothy','clin'],['vision','vis'],['vision','sante'],['urg','clin'],['urg','skl']];
-  const PARENT = {eng:'ds',ml:'ds',bi:'ds',db:'ds',sante:'ds',py:'eng',pandas:'eng',api:'eng',skl:'ml',gb:'ml',dl:'ml',vis:'ml',pbi:'bi',dax:'bi',sql:'db',mongo:'db',neo:'db',onto:'sante',clin:'sante',
+    ['eng','py'],['eng','pandas'],['eng','api'],['ml','skl'],['ml','gb'],['ml','dl'],['bi','pbi'],['bi','dax'],['db','sql'],['db','mongo'],['db','neo'],['sante','onto'],['sante','clin'],
+    ['orange','api'],['orange','pandas'],['falcon','ml'],['falcon','pbi'],['esenca','pbi'],['esenca','sql'],['bcn','gb'],['bcn','skl'],['off','api'],['off','mongo'],['ontothy','onto'],['ontothy','clin'],['vision','dl'],['vision','sante'],['urg','clin'],['urg','skl']];
+  const PARENT = {eng:'ds',ml:'ds',bi:'ds',db:'ds',sante:'ds',py:'eng',pandas:'eng',api:'eng',skl:'ml',gb:'ml',dl:'ml',pbi:'bi',dax:'bi',sql:'db',mongo:'db',neo:'db',onto:'sante',clin:'sante',
     orange:'eng',falcon:'ml',bcn:'ml',esenca:'bi',off:'db',ontothy:'sante',vision:'sante',urg:'sante'};
   let W = 0, H = 0, dpr = 1, sc = 1, drag = null, hover = null, running = false, settleFrames = 0, visible = true, pattern = null;
   let seed = 11; const rnd = () => (seed = (seed * 16807) % 2147483647) / 2147483647;
@@ -2068,14 +2068,16 @@ updatePill();
     });
     for (let k = 0; k < 600; k++) step(0, false);
   }
+  /* une étiquette trop proche du bord droit s’affiche à gauche de son point */
+  const flips = n => n.x + (n.bw || 0) > W - 4, edgeL = n => flips(n) ? n.x - n.bw : n.x - 8, edgeR = n => flips(n) ? n.x + 8 : n.x + (n.bw || 0);
   function step(t, wander){
     const [cx, cy] = center(), REP = 2600 * sc * sc, K = .03, C = .0036;
     for (const n of nodes){ n.fx = 0; n.fy = 0; }
     for (let i = 0; i < nodes.length; i++) for (let j = i + 1; j < nodes.length; j++){
       const a = nodes[i], b = nodes[j]; let dx = a.x - b.x, dy = a.y - b.y; const d2 = dx*dx + dy*dy + .01, d = Math.sqrt(d2), f = REP / d2;
       dx /= d; dy /= d; a.fx += dx*f; a.fy += dy*f; b.fx -= dx*f; b.fy -= dy*f;
-      const ox = Math.min(a.x + (a.bw || 0), b.x + (b.bw || 0)) - Math.max(a.x - 8, b.x - 8), oy = 20 - Math.abs(a.y - b.y);
-      if (ox > 0 && oy > 0){ const dir = a.y <= b.y ? -1 : 1, push = oy * .09; a.fy += dir*push; b.fy -= dir*push; const hx = Math.min(ox, 30) * .012 * (a.x <= b.x ? -1 : 1); a.fx += hx; b.fx -= hx; }
+      const ox = Math.min(edgeR(a), edgeR(b)) - Math.max(edgeL(a), edgeL(b)), oy = 20 - Math.abs(a.y - b.y);
+      if (ox > 0 && oy > 0){ const dir = a.y <= b.y ? -1 : 1, push = oy * .13; a.fy += dir*push; b.fy -= dir*push; const hx = Math.min(ox, 30) * .012 * (a.x <= b.x ? -1 : 1); a.fx += hx; b.fx -= hx; }
     }
     for (const [a, b] of links){
       const L = (a.lvl === 0 || b.lvl === 0 ? 118 : (a.lvl === 3 || b.lvl === 3 ? 92 : 70)) * sc;
