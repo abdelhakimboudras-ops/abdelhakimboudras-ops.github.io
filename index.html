@@ -5,10 +5,10 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta property="og:type" content="website">
 <meta property="og:title" content="Abdelhakim Boudra · Data science">
-<meta property="og:description" content="Data scientist en formation, du pipeline de données au modèle prédictif et au tableau de bord. Stage de 6 mois à partir de mars 2027.">
+<meta property="og:description" content="Data scientist en formation, du pipeline de données au modèle prédictif et au tableau de bord, avec des projets d’IA en santé. Stage de 6 mois à partir de mars 2027.">
 <style>body{margin:0}img{max-width:100%}[hidden]{display:none!important}</style>
 <title>Abdelhakim Boudra</title>
-<meta name="description" content="Abdelhakim Boudra, data scientist en formation : pipelines de données, machine learning et BI. Stage de 6 mois à partir de mars 2027.">
+<meta name="description" content="Abdelhakim Boudra, data scientist en formation : pipelines de données, machine learning, BI et IA en santé. Stage de 6 mois à partir de mars 2027.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Faculty+Glyphic&family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@300;400;500&display=swap">
@@ -227,7 +227,7 @@ section,footer{scroll-margin-top:72px}
 .stats{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,170px),1fr));border-top:1px solid var(--line)}
 .stats li{border-bottom:1px solid var(--line)}
 .stat{display:grid;gap:10px;align-content:start;width:100%;height:100%;text-align:left;background:none;border:0;padding:22px 18px 22px 0;cursor:pointer;color:inherit}
-.stat b{font:300 clamp(36px,3.6vw,52px)/1 var(--sans);letter-spacing:-.025em;color:var(--petrol);transition:color .2s;white-space:nowrap}
+.stat b{font:300 clamp(30px,2.75vw,42px)/1 var(--sans);letter-spacing:-.025em;color:var(--petrol);transition:color .2s;white-space:nowrap}
 .stat span{font:500 10.5px/1.45 var(--mono);letter-spacing:.12em;text-transform:uppercase;color:var(--muted);max-width:19ch}
 .stat:hover b,.stat:focus-visible b{color:var(--c2)}
 .stat:hover span::after,.stat:focus-visible span::after{content:" →";color:var(--ink)}
@@ -329,10 +329,10 @@ section,footer{scroll-margin-top:72px}
 
 
 /* ---------- lab tabs & panels ---------- */
-.lab-tabs{display:flex;gap:28px;margin-top:40px;border-bottom:1px solid var(--line);overflow-x:auto;scrollbar-width:thin}
+.lab-tabs{display:flex;gap:24px;margin-top:40px;border-bottom:1px solid var(--line);overflow-x:auto;scrollbar-width:thin}
 .lab-tab{flex:none;display:grid;gap:5px;text-align:left;background:none;border:0;border-bottom:2px solid transparent;margin-bottom:-1px;padding:12px 0 14px;cursor:pointer;color:var(--muted);transition:color .2s,border-color .2s}
 .lab-tab span{font:500 10px/1 var(--mono);letter-spacing:.14em}
-.lab-tab b{font:400 clamp(19px,1.7vw,24px)/1.1 var(--display);white-space:nowrap}
+.lab-tab b{font:400 clamp(18px,1.4vw,21px)/1.1 var(--display);white-space:nowrap}
 .lab-tab:hover{color:var(--ink-2)}
 .lab-tab[aria-selected="true"]{color:var(--ink);border-bottom-color:var(--petrol)}
 .lab-tab[aria-selected="true"] span{color:var(--c1)}
@@ -425,7 +425,7 @@ section,footer{scroll-margin-top:72px}
 /* skills matrix */
 .mx-filters{display:flex;flex-wrap:wrap;gap:8px;margin:4px 0 16px}
 .mx-scroll{overflow-x:auto;border-top:1px solid var(--ink)}
-.mx{width:100%;min-width:700px;border-collapse:collapse;font:400 14px/1.3 var(--sans)}
+.mx{width:100%;min-width:780px;border-collapse:collapse;font:400 14px/1.3 var(--sans)}
 .mx th,.mx td{border-bottom:1px solid var(--line);padding:0;height:40px}
 .mx thead th{height:auto;padding:10px 4px;vertical-align:bottom;border-bottom:1px solid var(--line)}
 .mx-corner{text-align:left;font:500 9.5px/1.2 var(--mono);letter-spacing:.12em;text-transform:uppercase;color:var(--muted);width:30%}
@@ -438,6 +438,16 @@ section,footer{scroll-margin-top:72px}
 .mx .hl{background:rgba(0,128,154,.08)}
 .mx tbody th.hl{background:#E6E6E0}
 .mx td.hot{background:rgba(199,128,44,.2)}
+
+/* scheduling + bounding box labs */
+.or-name{font:400 15px/1.4 var(--sans);color:var(--ink-2)}
+.or-b{transition:opacity .15s}
+.or-b:hover{opacity:.82}
+#bxSvg:focus-visible{outline-offset:6px}
+.iou-th>div:first-child{display:grid;grid-template-columns:repeat(10,minmax(0,1fr));gap:3px}
+.iou-th i{height:14px;border-radius:2px;background:var(--c0);transition:background .2s}
+.iou-th i.on{background:var(--c1)}
+.iou-ax{display:flex;justify-content:space-between;margin-top:7px;font:500 10px/1 var(--mono);letter-spacing:.1em;text-transform:uppercase;color:var(--muted)}
 
 @media (max-width:900px){
   .dash-charts{grid-template-columns:minmax(0,1fr)}
@@ -512,7 +522,7 @@ section,footer{scroll-margin-top:72px}
       <a class="btn" href="#contact">Me contacter <i aria-hidden="true">→</i></a>
     </div>
     <div class="hero-stage" id="stage">
-      <canvas id="graph" role="img" aria-label="Graphe interactif de mes compétences et projets : data engineering, machine learning, BI, bases de données et IA en santé, reliés aux projets Orange, Falcon Marketing, ESENCA, Airbnb Barcelone, Open Food Facts et OntoThyroid. Les nœuds se déplacent à la souris ou au doigt."></canvas>
+      <canvas id="graph" role="img" aria-label="Graphe interactif de mes compétences et projets : data engineering, machine learning, BI, bases de données et IA en santé, reliés aux projets Orange, Falcon Marketing, ESENCA, Airbnb Barcelone, Open Food Facts, OntoThyroid, détection de seringues et urgences du CHU de Lille. Les nœuds se déplacent à la souris ou au doigt."></canvas>
       <div class="grab" id="grab" aria-hidden="true">Déplacer</div>
       <p class="stage-cap label">( Fig. 00 — Compétences et projets<span class="cap-hint"> · cliquez un nœud</span> )</p>
     </div>
@@ -532,7 +542,7 @@ section,footer{scroll-margin-top:72px}
   <section class="dossier" id="anamnese">
     <div class="wrap row">
       <p class="label">( Anamnèse )</p>
-      <p class="lede">Je suis Abdelhakim, étudiant en Master Management de l’IA en Santé à Centrale Lille et à l’ILIS, après un BUT Science des données à l’Université de Lille. Chez Orange, Falcon Marketing et ESENCA, j’ai appris à partir d’un besoin métier pour aller jusqu’au modèle ou au tableau de bord.</p>
+      <p class="lede">Je suis Abdelhakim, étudiant en Master Management de l’IA en Santé à Centrale Lille et à l’ILIS, après un BUT Science des données à l’Université de Lille. Chez Orange, Falcon Marketing et ESENCA, j’ai appris à partir d’un besoin métier pour aller jusqu’au modèle ou au tableau de bord. En Master, j’applique cette méthode à la santé&nbsp;: <button type="button" class="reveal" data-prev="vision">vision par ordinateur<span class="chip" data-chip="vision"></span></button>, <button type="button" class="reveal" data-prev="urg">flux des urgences<span class="chip" data-chip="urg"></span></button> et données cliniques.</p>
     </div>
     <div class="wrap row">
       <p class="label">( Indications )</p>
@@ -545,9 +555,9 @@ section,footer{scroll-margin-top:72px}
       <p class="label">( En chiffres )</p>
       <ul class="stats">
         <li><button type="button" class="stat" data-go="parcours"><b>3</b><span>expériences en data analyse</span></button></li>
-        <li><button type="button" class="stat" data-open="bcn-roc"><b>15&nbsp;293</b><span>annonces Airbnb analysées</span></button></li>
+        <li><button type="button" class="stat" data-open="urg"><b>336&nbsp;074</b><span>passages aux urgences analysés</span></button></li>
         <li><button type="button" class="stat" data-open="bcn-roc"><b>0,92</b><span>d’AUC sur la détection des licences</span></button></li>
-        <li><button type="button" class="stat" data-open="esenca"><b>3</b><span>tableaux de bord Power BI déployés</span></button></li>
+        <li><button type="button" class="stat" data-open="orange"><b>≈&nbsp;5&nbsp;h</b><span>gagnées par semaine chez Orange</span></button></li>
       </ul>
     </div>
   </section>
@@ -566,7 +576,7 @@ section,footer{scroll-margin-top:72px}
       <div class="ring" id="ring">
         <div class="ring-center">
           <p class="label">( I — Résultats )</p>
-          <h2>Huit figures tirées de mes projets et de mes stages.</h2>
+          <h2>Dix figures tirées de mes projets et de mes stages.</h2>
           <p class="label">Choisissez une figure ↓</p>
         </div>
       </div>
@@ -577,7 +587,7 @@ section,footer{scroll-margin-top:72px}
     </div>
   </section>
 
-  <div class="band grain" aria-hidden="true"><div class="band-track"><span>Python</span><span>Pandas</span><span>NumPy</span><span>scikit-learn</span><span>Keras</span><span>PyTorch</span><span>SQL</span><span>R</span><span>SAS</span><span>Power BI</span><span>DAX</span><span>MongoDB</span><span>Neo4j</span><span>Oracle</span><span>SQL Server</span><span>Jupyter</span><span>Weka</span><span>Protégé</span><span>Python</span><span>Pandas</span><span>NumPy</span><span>scikit-learn</span><span>Keras</span><span>PyTorch</span><span>SQL</span><span>R</span><span>SAS</span><span>Power BI</span><span>DAX</span><span>MongoDB</span><span>Neo4j</span><span>Oracle</span><span>SQL Server</span><span>Jupyter</span><span>Weka</span><span>Protégé</span></div></div>
+  <div class="band grain" aria-hidden="true"><div class="band-track"><span>Python</span><span>Pandas</span><span>NumPy</span><span>scikit-learn</span><span>Keras</span><span>PyTorch</span><span>SQL</span><span>R</span><span>SAS</span><span>Power BI</span><span>DAX</span><span>MongoDB</span><span>Neo4j</span><span>Oracle</span><span>SQL Server</span><span>YOLO</span><span>Roboflow</span><span>CVAT</span><span>Qlik Sense</span><span>VBA</span><span>Jupyter</span><span>Weka</span><span>Protégé</span><span>Python</span><span>Pandas</span><span>NumPy</span><span>scikit-learn</span><span>Keras</span><span>PyTorch</span><span>SQL</span><span>R</span><span>SAS</span><span>Power BI</span><span>DAX</span><span>MongoDB</span><span>Neo4j</span><span>Oracle</span><span>SQL Server</span><span>YOLO</span><span>Roboflow</span><span>CVAT</span><span>Qlik Sense</span><span>VBA</span><span>Jupyter</span><span>Weka</span><span>Protégé</span></div></div>
 
   <section class="dossier" id="protocole">
     <div class="wrap row">
@@ -585,11 +595,11 @@ section,footer{scroll-margin-top:72px}
       <div>
         <p class="lede">Pour une équipe data comme pour un service de santé, la méthode reste la même.</p>
         <ol class="steps">
-          <li class="step"><span class="step-n">01</span><h3>Comprendre</h3><p>Je pars du besoin métier ou clinique et je le traduis en indicateurs et en questions auxquelles les données peuvent répondre.</p><div class="step-links"><button type="button" data-open="esenca">ESENCA</button><button type="button" data-open="orange">Orange</button></div></li>
-          <li class="step"><span class="step-n">02</span><h3>Fiabiliser</h3><p>Collecte par API, nettoyage, structuration et contrôle qualité avec Pandas, avant toute modélisation.</p><div class="step-links"><button type="button" data-open="orange">Orange</button><button type="button" data-open="falcon">Falcon</button><button type="button" data-open="off">Open Food Facts</button><button type="button" class="try" data-lab="qualite">Essayer ↓</button></div></li>
-          <li class="step"><span class="step-n">03</span><h3>Modéliser</h3><p>Régression, classification, clustering, gradient boosting ou deep learning, selon ce que le problème demande.</p><div class="step-links"><button type="button" data-open="bcn-roc">Airbnb BCN</button><button type="button" data-open="falcon">Falcon</button><button type="button" data-open="onto-kappa">OntoThyroid</button><button type="button" class="try" data-lab="surapp">Essayer ↓</button></div></li>
-          <li class="step"><span class="step-n">04</span><h3>Évaluer</h3><p>Validation croisée groupée, audit des fuites de données, métriques adaptées comme le Kappa ou l’AUC, analyse d’équité.</p><div class="step-links"><button type="button" data-open="bcn-roc">Airbnb BCN</button><button type="button" data-open="onto-kappa">OntoThyroid</button><button type="button" class="try" data-lab="kappa">Exactitude et Kappa ↓</button><button type="button" class="try" data-lab="fuite">Fuite de données ↓</button></div></li>
-          <li class="step"><span class="step-n">05</span><h3>Livrer</h3><p>Une solution documentée, testée et mise en production, puis restituée aux équipes métier via Power BI.</p><div class="step-links"><button type="button" data-open="orange">Orange</button><button type="button" data-open="esenca">ESENCA</button><button type="button" data-open="falcon">Falcon</button><button type="button" class="try" data-lab="tableau">Essayer ↓</button></div></li>
+          <li class="step"><span class="step-n">01</span><h3>Comprendre</h3><p>Je pars du besoin métier ou clinique et je le traduis en indicateurs et en questions auxquelles les données peuvent répondre.</p><div class="step-links"><button type="button" data-open="esenca">ESENCA</button><button type="button" data-open="orange">Orange</button><button type="button" data-open="urg">Urgences CHU</button></div></li>
+          <li class="step"><span class="step-n">02</span><h3>Fiabiliser</h3><p>Collecte par API, nettoyage, structuration et contrôle qualité avec Pandas, avant toute modélisation.</p><div class="step-links"><button type="button" data-open="orange">Orange</button><button type="button" data-open="falcon">Falcon</button><button type="button" data-open="off">Open Food Facts</button><button type="button" data-open="urg">Urgences CHU</button><button type="button" class="try" data-lab="qualite">Essayer ↓</button></div></li>
+          <li class="step"><span class="step-n">03</span><h3>Modéliser</h3><p>Régression, classification, détection d’objets ou ordonnancement, selon ce que le problème demande. Le modèle le plus simple d’abord.</p><div class="step-links"><button type="button" data-open="bcn-roc">Airbnb BCN</button><button type="button" data-open="falcon">Falcon</button><button type="button" data-open="onto-kappa">OntoThyroid</button><button type="button" data-open="vision">Seringues</button><button type="button" data-open="urg">Urgences CHU</button><button type="button" class="try" data-lab="surapp">Surapprentissage ↓</button><button type="button" class="try" data-lab="urgences">Ordonnancer les urgences ↓</button></div></li>
+          <li class="step"><span class="step-n">04</span><h3>Évaluer</h3><p>Validation croisée groupée, audit des fuites de données, métriques adaptées comme le Kappa ou l’AUC, analyse d’équité.</p><div class="step-links"><button type="button" data-open="bcn-roc">Airbnb BCN</button><button type="button" data-open="onto-kappa">OntoThyroid</button><button type="button" data-open="vision">Seringues</button><button type="button" class="try" data-lab="kappa">Exactitude et Kappa ↓</button><button type="button" class="try" data-lab="fuite">Fuite de données ↓</button><button type="button" class="try" data-lab="boite">Juger une boîte ↓</button></div></li>
+          <li class="step"><span class="step-n">05</span><h3>Livrer</h3><p>Une solution documentée et mise en production, expliquée à ceux qui l’utilisent, puis ajustée d’après leurs retours.</p><div class="step-links"><button type="button" data-open="orange">Orange</button><button type="button" data-open="esenca">ESENCA</button><button type="button" data-open="falcon">Falcon</button><button type="button" class="try" data-lab="tableau">Essayer ↓</button></div></li>
         </ol>
       </div>
     </div>
@@ -599,7 +609,7 @@ section,footer{scroll-margin-top:72px}
     <div class="wrap row">
       <p class="label">( Laboratoire )</p>
       <div>
-        <p class="lede">Cinq expériences interactives, une pour chaque étape de ma méthode. Les données sont fictives, les gestes sont ceux que j’applique sur les vrais projets.</p>
+        <p class="lede">Sept expériences interactives, rattachées aux étapes de ma méthode. Les données sont fictives, les gestes sont ceux que j’applique sur les vrais projets.</p>
         <p class="label hint">Démos interactives · données simulées</p>
       </div>
     </div>
@@ -607,8 +617,10 @@ section,footer{scroll-margin-top:72px}
       <div class="lab-tabs" role="tablist" aria-label="Expériences du laboratoire">
         <button type="button" class="lab-tab" role="tab" id="tab-qualite" aria-controls="pan-qualite" aria-selected="true" data-tab="qualite"><span>02 · FIABILISER</span><b>Qualité des données</b></button>
         <button type="button" class="lab-tab" role="tab" id="tab-surapp" aria-controls="pan-surapp" aria-selected="false" data-tab="surapp" tabindex="-1"><span>03 · MODÉLISER</span><b>Surapprentissage</b></button>
+        <button type="button" class="lab-tab" role="tab" id="tab-urgences" aria-controls="pan-urgences" aria-selected="false" data-tab="urgences" tabindex="-1"><span>03 · MODÉLISER</span><b>Ordonnancement</b></button>
         <button type="button" class="lab-tab" role="tab" id="tab-kappa" aria-controls="pan-kappa" aria-selected="false" data-tab="kappa" tabindex="-1"><span>04 · ÉVALUER</span><b>Exactitude et Kappa</b></button>
         <button type="button" class="lab-tab" role="tab" id="tab-fuite" aria-controls="pan-fuite" aria-selected="false" data-tab="fuite" tabindex="-1"><span>04 · ÉVALUER</span><b>Fuite de données</b></button>
+        <button type="button" class="lab-tab" role="tab" id="tab-boite" aria-controls="pan-boite" aria-selected="false" data-tab="boite" tabindex="-1"><span>04 · ÉVALUER</span><b>Juger une boîte</b></button>
         <button type="button" class="lab-tab" role="tab" id="tab-tableau" aria-controls="pan-tableau" aria-selected="false" data-tab="tableau" tabindex="-1"><span>05 · LIVRER</span><b>Tableau de bord</b></button>
       </div>
 
@@ -727,6 +739,59 @@ section,footer{scroll-margin-top:72px}
         </div>
       </div>
 
+      <!-- 03b scheduling -->
+      <div class="lab-panel" role="tabpanel" id="pan-urgences" aria-labelledby="tab-urgences" hidden>
+        <div class="lab-head">
+          <h3>Qui passe en premier&nbsp;?</h3>
+          <p>24 patients fictifs, quelques box et un délai cible selon la gravité. Choisissez une règle de priorité, puis laissez la recherche locale l’améliorer. Le score additionne les retards, et un patient grave y pèse cinq fois plus qu’un patient léger.</p>
+          <div class="lab-links"><button type="button" class="lab-proj" data-open="urg">Projet lié&nbsp;: Urgences du CHU →</button></div>
+        </div>
+        <div class="lab">
+          <figure class="lab-viz">
+            <svg id="orSvg" viewBox="0 0 400 250" role="img" aria-label="Planning des box : chaque barre est un patient, colorée selon sa gravité. Les résultats sont repris à côté."></svg>
+            <figcaption class="lab-legend"><span><i class="sw-box" style="background:var(--warn)"></i>Grave · 15 min</span><span><i class="sw-box" style="background:var(--c2)"></i>Modéré · 60 min</span><span><i class="sw-box" style="background:var(--c1)"></i>Léger · 120 min</span><span><i class="sw-box" style="border:2px solid var(--ink)"></i>En retard</span></figcaption>
+          </figure>
+          <div class="lab-ctrl">
+            <div class="ctrl"><span class="ctrl-l">Règle de priorité</span><div class="seg" id="orRule" role="group" aria-label="Règle de priorité"><button type="button" data-rule="FIFO" aria-pressed="true">FIFO</button><button type="button" data-rule="SPT" aria-pressed="false">SPT</button><button type="button" data-rule="EDD" aria-pressed="false">EDD</button><button type="button" data-rule="ST" aria-pressed="false">ST</button></div><span class="or-name" id="orName"></span></div>
+            <div class="ctrl"><label for="orBox">Box disponibles <output id="orBoxOut" for="orBox">3</output></label><input id="orBox" type="range" min="2" max="6" step="1" value="3"></div>
+            <div class="btn-row"><button type="button" class="chipf" id="orLs" aria-pressed="false">Recherche locale</button><button type="button" class="chipf" id="orNew">Nouvelle journée</button></div>
+            <div class="metrics">
+              <div class="metric key"><b id="orCost">–</b><span>Retard pondéré</span></div>
+              <div class="metric"><b id="orVs">–</b><span>Écart avec FIFO</span></div>
+              <div class="metric"><b id="orWait">–</b><span>Attente moyenne</span></div>
+              <div class="metric"><b id="orLate">–</b><span>Patients graves en retard</span></div>
+            </div>
+            <p class="lab-say" id="orSay" aria-live="polite"></p>
+          </div>
+        </div>
+      </div>
+
+      <!-- 04c bounding box -->
+      <div class="lab-panel" role="tabpanel" id="pan-boite" aria-labelledby="tab-boite" hidden>
+        <div class="lab-head">
+          <h3>Une boîte juste, mais à quel point&nbsp;?</h3>
+          <p>Un détecteur d’objets est jugé sur la boîte qu’il dessine. Déplacez la boîte bleue ou tirez ses coins&nbsp;: l’IoU mesure son recouvrement avec la vraie boîte, en pointillés. La mAP50 se contente d’un IoU de 0,50, la mAP50-95 teste dix seuils de plus en plus exigeants.</p>
+          <div class="lab-links"><button type="button" class="lab-proj" data-open="vision">Projet lié&nbsp;: Détection de seringues →</button></div>
+        </div>
+        <div class="lab">
+          <figure class="lab-viz">
+            <svg id="bxSvg" viewBox="0 0 400 260" role="application" tabindex="0"></svg>
+            <figcaption class="lab-legend"><span><i class="sw-box" style="border:1.5px dashed var(--ink)"></i>Vraie boîte</span><span><i class="sw-box" style="border:2px solid var(--c1)"></i>Boîte prédite, à déplacer</span><span><i class="sw-box" style="background:rgba(0,128,154,.22)"></i>Recouvrement</span></figcaption>
+          </figure>
+          <div class="lab-ctrl">
+            <div class="ctrl"><span class="ctrl-l">Exemples</span><div class="btn-row" id="bxPre"><button type="button" class="chipf" data-pre="fit">Bien ajustée</button><button type="button" class="chipf" data-pre="big">Trop large</button><button type="button" class="chipf" data-pre="off">Décalée</button></div></div>
+            <div class="metrics">
+              <div class="metric key"><b id="bxIou">–</b><span>IoU</span></div>
+              <div class="metric"><b id="bx50">–</b><span>Verdict de la mAP50</span></div>
+              <div class="metric"><b id="bxN">–</b><span>Seuils passés, mAP50-95</span></div>
+              <div class="metric"><b id="bxOut">–</b><span>Surface de boîte inutile</span></div>
+            </div>
+            <div class="iou-th"><div id="bxTh" aria-hidden="true"></div><div class="iou-ax" aria-hidden="true"><span>0,50</span><span>Seuils d’IoU</span><span>0,95</span></div></div>
+            <p class="lab-say" id="bxSay" aria-live="polite"></p>
+          </div>
+        </div>
+      </div>
+
       <!-- 05 dashboard -->
       <div class="lab-panel" role="tabpanel" id="pan-tableau" aria-labelledby="tab-tableau" hidden>
         <div class="lab-head">
@@ -768,13 +833,13 @@ section,footer{scroll-margin-top:72px}
         </div>
         <h3 class="label cv-h">Expérience</h3>
         <ol class="tl">
-          <li class="tl-row"><span class="tl-date">09/2025 – 12/2025</span><div><h4>Data Analyst <span>— Orange (B2B)</span></h4><p class="label">Mission</p><p class="txt">Pipeline Python automatisé (API REST) pour collecter des données de prospection B2B, nettoyage et contrôle qualité avec Pandas, solution documentée, testée et mise en production.</p><button type="button" class="tl-link" data-open="orange">Voir la fig. 03 →</button></div></li>
-          <li class="tl-row"><span class="tl-date">03/2025 – 07/2025</span><div><h4>Data Analyst <span>— Falcon Marketing</span></h4><p class="label">Stage</p><p class="txt">Analyse de données CRM, indicateurs de performance et tableaux de bord décisionnels, modèle prédictif par régression, restitution aux équipes métier via Power BI.</p><button type="button" class="tl-link" data-open="falcon">Voir la fig. 04 →</button></div></li>
-          <li class="tl-row"><span class="tl-date">04/2024 – 06/2024</span><div><h4>Analyste BI <span>— ESENCA</span></h4><p class="label">Stage</p><p class="txt">Trois tableaux de bord Power BI (modélisation en étoile, mesures DAX) sur plusieurs millions de lignes extraites d’une base HFSQL.</p><button type="button" class="tl-link" data-open="esenca">Voir la fig. 05 →</button></div></li>
+          <li class="tl-row"><span class="tl-date">09/2025 – 12/2025</span><div><h4>Data Analyst <span>— Orange (B2B)</span></h4><p class="label">Mission</p><p class="txt">Pipeline Python automatisé (API REST) pour l’équipe commerciale B2B, mis en production, documenté et transmis&nbsp;: environ 10&nbsp;000 prospects collectés et 5&nbsp;h gagnées par semaine.</p><button type="button" class="tl-link" data-open="orange">Voir la fig. 05 →</button></div></li>
+          <li class="tl-row"><span class="tl-date">03/2025 – 07/2025</span><div><h4>Data Analyst <span>— Falcon Marketing</span></h4><p class="label">Stage</p><p class="txt">Une dizaine de KPI suivis sous Power BI, recommandations aux équipes métier, modèle prédictif par régression et reporting automatisé en VBA et Python.</p><button type="button" class="tl-link" data-open="falcon">Voir la fig. 06 →</button></div></li>
+          <li class="tl-row"><span class="tl-date">04/2024 – 06/2024</span><div><h4>Analyste BI <span>— ESENCA (groupe Novancens)</span></h4><p class="label">Stage</p><p class="txt">Besoins recueillis auprès de 5 managers, trois tableaux de bord Power BI livrés (modélisation en étoile, DAX), puis prise en main et ajustements d’après leurs retours.</p><button type="button" class="tl-link" data-open="esenca">Voir la fig. 07 →</button></div></li>
         </ol>
         <h3 class="label cv-h">Formation</h3>
         <ol class="tl">
-          <li class="tl-row"><span class="tl-date">2026 – 2028</span><div><h4>Master Management de l’IA en Santé (MIAS) <span>— Centrale Lille &amp; ILIS</span></h4><p class="label">M1 en cours</p><p class="txt">Machine learning et data science pour la santé · IA symbolique (ontologies médicales, NLP) · management de projets IA · éthique et réglementation de l’IA en santé · biologie computationnelle · SI hospitaliers.</p></div></li>
+          <li class="tl-row"><span class="tl-date">2026 – 2028</span><div><h4>Master Management de l’IA en Santé (MIAS) <span>— Centrale Lille &amp; ILIS</span></h4><p class="label">M1 en cours</p><p class="txt">Machine learning et data science pour la santé · vision par ordinateur · ordonnancement et optimisation · IA symbolique (ontologies médicales, NLP) · management de projets IA · éthique et réglementation de l’IA en santé · biologie computationnelle · SI hospitaliers.</p></div></li>
           <li class="tl-row"><span class="tl-date">2022 – 2025</span><div><h4>BUT Science des données <span>— Université de Lille</span></h4></div></li>
         </ol>
         <h3 class="label cv-h">Compétences × projets</h3>
@@ -789,14 +854,14 @@ section,footer{scroll-margin-top:72px}
         <div class="mx-scroll"><table class="mx" id="mx"><caption class="label" style="text-align:left;padding:10px 0;caption-side:bottom">Survolez une case pour voir ce qui a été fait · cliquez un projet pour ouvrir son dossier</caption></table></div>
         <h3 class="label cv-h">Toutes les compétences</h3>
         <dl class="skills">
-          <div><dt>Langages &amp; data</dt><dd>Python (Pandas, NumPy, scikit-learn, Keras, PyTorch, owlready2) · SQL · R · SAS · Jupyter</dd></div>
-          <div><dt>Machine learning</dt><dd>Régression, classification, clustering · Random Forest, Gradient Boosting · deep learning (CNN) · NLP</dd></div>
+          <div><dt>Langages &amp; data</dt><dd>Python (Pandas, NumPy, scikit-learn, Keras, PyTorch, owlready2) · SQL · R · SAS · VBA · Git · Jupyter</dd></div>
+          <div><dt>Machine learning</dt><dd>Régression, classification, clustering · Random Forest, Gradient Boosting · deep learning (CNN) · vision par ordinateur (YOLO, Roboflow, CVAT) · NLP</dd></div>
           <div><dt>Santé numérique</dt><dd>Données cliniques · aide à la décision clinique · systèmes d’information hospitaliers · RGPD, AI Act</dd></div>
-          <div><dt>BI &amp; bases</dt><dd>Power BI · DAX · modélisation en étoile · SQL Server · Oracle · MongoDB · Neo4j · HFSQL</dd></div>
+          <div><dt>BI &amp; bases</dt><dd>Power BI · DAX · Qlik Sense · Excel · modélisation en étoile · SQL Server · Oracle · MongoDB · Neo4j · HFSQL</dd></div>
           <div><dt>Ontologies &amp; IA</dt><dd>Protégé · OWL · SWRL · SPARQL · Weka · ingénierie des connaissances · IA explicable (XAI)</dd></div>
-          <div><dt>Gestion de projet</dt><dd>Pilotage de projets IA · gestion de l’innovation · communication et valorisation de solutions IA</dd></div>
-          <div><dt>Langues</dt><dd>Français (langue maternelle) · anglais B2, intermédiaire avancé (anglais scientifique appliqué à la santé)</dd></div>
-          <div><dt>Qualités</dt><dd>Esprit analytique · rigueur · autonomie · travail en équipe · communication des résultats</dd></div>
+          <div><dt>Projet &amp; déploiement</dt><dd>Recueil des besoins · mise en production · documentation · accompagnement des utilisateurs · pilotage de projets IA</dd></div>
+          <div><dt>Langues</dt><dd>Français (langue maternelle) · anglais B2</dd></div>
+          <div><dt>Qualités</dt><dd>Autonomie · proactivité · capacité d’analyse · rigueur · communication · pédagogie · travail transverse</dd></div>
         </dl>
       </div>
     </div>
@@ -807,7 +872,7 @@ section,footer{scroll-margin-top:72px}
       <p class="label">( Posologie )</p>
       <div>
         <p class="poso-text">Stage de 6&nbsp;mois, à partir de mars 2027. Renouvelable en alternance en M2&nbsp;: 3&nbsp;semaines en entreprise, 1&nbsp;semaine à l’école.</p>
-        <p class="label">Mobilité&nbsp;: France · Anglais B2</p>
+        <p class="label">Mobilité&nbsp;: France et international · Anglais B2</p>
       </div>
     </div>
   </section>
@@ -999,17 +1064,100 @@ function figNoSql(){
   return svg(s);
 }
 
+/* seringue dessinée à l'horizontale, 130 de long, centrée sur 0 */
+function syringeArt(liquid){
+  let g = `<rect x="-65" y="-11" width="4" height="22" rx="1.5" style="fill:var(--f-ink)"/><rect x="-61" y="-2" width="32" height="4" style="fill:var(--f-ink);opacity:.75"/>` +
+    `<rect x="-31" y="-13" width="4" height="26" rx="1.5" style="fill:var(--f-ink)"/>` +
+    `<rect x="-3" y="-8" width="34" height="16" style="fill:${liquid || 'var(--f-acc)'};opacity:.85"/><rect x="-7" y="-8" width="4" height="16" style="fill:var(--f-ink)"/>` +
+    `<rect x="-27" y="-8" width="58" height="16" rx="2" style="fill:none;stroke:var(--f-ink)" stroke-width="1.3"/>` +
+    `<rect x="31" y="-2.5" width="6" height="5" style="fill:var(--f-ink)"/><line x1="37" y1="0" x2="65" y2="0" style="stroke:var(--f-ink)" stroke-width="1.1"/>`;
+  for (let i = 0; i < 6; i++) g += `<line x1="${-20 + i*8.4}" y1="-8" x2="${-20 + i*8.4}" y2="${i % 2 ? -4.5 : -2.5}" style="stroke:var(--f-ink)" stroke-width=".8"/>`;
+  return g;
+}
+function figBox(){
+  let s = T(10, 17, 'YOLO26n · trouver, puis reconnaître', 'ft-m');
+  s += `<g transform="translate(120 92) rotate(-20)">${syringeArt()}</g>`;
+  const x = 53, y = 58, w = 133, h = 68;
+  s += `<rect x="${x}" y="${y}" width="${w}" height="${h}" style="fill:var(--f-acc);fill-opacity:.1;stroke:var(--f-acc)" stroke-width="1.2" stroke-dasharray="3 2.5"/>`;
+  [[x, y, 1, 1], [x + w, y, -1, 1], [x, y + h, 1, -1], [x + w, y + h, -1, -1]].forEach(c => {
+    s += `<path d="M${c[0] + 11*c[2]} ${c[1]}H${c[0]}V${c[1] + 11*c[3]}" style="fill:none;stroke:var(--f-acc)" stroke-width="2.4"/>`;
+  });
+  s += `<rect x="${x - 1.2}" y="${y - 15}" width="80" height="14" style="fill:var(--f-acc)"/>` + T(x + 4, y - 5, 'seringue 60 mL', 'ft-b', 'start', 'style="fill:var(--f-bg)"');
+  s += T(10, 154, 'Position · type · contenu', 'ft-m');
+  return svg(s);
+}
+function figEnrich(){
+  const x0 = 88, W = 112;
+  let s = T(10, 19, 'mAP50-95 · avant / après 2ᵉ campagne', 'ft-m');
+  [['Test', .747, .825], ['Scène inédite', .326, .689]].forEach((r, i) => {
+    const y = 36 + i*46;
+    s += T(10, y + 17, r[0]);
+    s += `<rect x="${x0}" y="${y}" width="${f1(W*r[1])}" height="12" style="fill:var(--f-mut)"/>` + T(f1(x0 + W*r[1] + 5), y + 9.5, String(r[1]).replace('.', ','), 'ft-m');
+    s += `<rect x="${x0}" y="${y + 15}" width="${f1(W*r[2])}" height="12" style="fill:var(--f-acc)"/>` + T(f1(x0 + W*r[2] + 5), y + 24.5, String(r[2]).replace('.', ','), 'ft-b');
+  });
+  s += `<line x1="${x0}" y1="128" x2="${x0 + W}" y2="128" style="stroke:var(--f-mut)"/>`;
+  [0, .5, 1].forEach(v => { s += `<line x1="${x0 + W*v}" y1="125" x2="${x0 + W*v}" y2="131" style="stroke:var(--f-mut)"/>` + T(x0 + W*v, 141, String(v).replace('.', ','), 'ft-m', 'middle'); });
+  s += T(10, 160, '285 images · deux campagnes', 'ft-m');
+  return svg(s);
+}
+function figGantt(){
+  const x0 = 46, y0 = 32, rh = 23, ROW = [[[0, 38, 1], [40, 24, 0], [66, 50, 2], [120, 40, 0]], [[8, 52, 0], [62, 30, 1], [94, 66, 0]], [[4, 28, 2], [36, 62, 1], [102, 26, 0], [130, 36, 2]], [[18, 44, 0], [64, 40, 0], [108, 48, 1]]];
+  const st = ['fill:var(--f-soft);stroke:var(--f-ink)', 'fill:var(--f-acc);stroke:var(--f-acc)', 'fill:var(--f-ink);fill-opacity:.55;stroke:none'];
+  let s = T(10, 18, 'Box × temps · patients fictifs', 'ft-m');
+  [0, 45, 90, 135].forEach(v => { s += `<line x1="${x0 + v}" y1="${y0 - 4}" x2="${x0 + v}" y2="${y0 + 4*rh}" style="stroke:var(--f-mut)" stroke-width=".7" stroke-dasharray="1.5 3"/>`; });
+  ROW.forEach((r, i) => {
+    s += T(10, y0 + i*rh + 11, 'Box ' + (i + 1));
+    r.forEach(b => { s += `<rect x="${x0 + b[0]}" y="${y0 + i*rh}" width="${b[1]}" height="16" rx="2" style="${st[b[2]]}" stroke-width=".9"/>`; });
+  });
+  s += `<path d="M${x0} ${y0 + 4*rh + 2}H${x0 + 178}" style="stroke:var(--f-ink)"/>` + T(x0 + 178, y0 + 4*rh + 13, 'temps', 'ft-m', 'end');
+  s += T(10, 157, 'Règles de priorité + recherche locale', 'ft-m');
+  return svg(s);
+}
+function figPrevis(){
+  const x0 = 94, W = 104;
+  let s = T(10, 22, 'Arrivées par jour · erreur en patients', 'ft-m');
+  [['Référence', 17.0, 'var(--f-mut)'], ['Forêt aléatoire', 15.1, 'var(--f-ink)'], ['Régression', 14.5, 'var(--f-acc)']].forEach((r, i) => {
+    const y = 40 + i*30, w = W*r[1]/18;
+    s += T(10, y + 11, r[0]) + `<rect x="${x0}" y="${y}" width="${f1(w)}" height="15" style="fill:${r[2]}"/>` + T(f1(x0 + w + 5), y + 11, r[1].toFixed(1).replace('.', ','), 'ft-b');
+  });
+  s += `<line x1="${x0}" y1="134" x2="${x0 + W}" y2="134" style="stroke:var(--f-mut)"/>` + T(x0, 147, '0', 'ft-m', 'middle');
+  s += T(10, 162, 'Le modèle le plus simple gagne', 'ft-m');
+  return svg(s);
+}
+
 const FIGS = {
-  'bcn-roc':    {n:'01', label:'Airbnb BCN',  tone:'paper', fn:figRoc,      proj:'bcn'},
-  'bcn-top':    {n:'02', label:'Airbnb BCN',  tone:'dark',  fn:figTop200,   proj:'bcn'},
-  'orange':     {n:'03', label:'Orange',      tone:'iode',  fn:figPipeline, proj:'orange'},
-  'falcon':     {n:'04', label:'Falcon',      tone:'dark',  fn:figReg,      proj:'falcon'},
-  'esenca':     {n:'05', label:'ESENCA',      tone:'paper', fn:figStar,     proj:'esenca'},
-  'off':        {n:'06', label:'Open Food Facts', tone:'iode', fn:figOff,   proj:'but'},
-  'nosql':      {n:'07', label:'NoSQL',       tone:'dark',  fn:figNoSql,    proj:'but'},
-  'onto-kappa': {n:'08', label:'OntoThyroid', tone:'paper', fn:figKappa,    proj:'onto'}
+  'vision':     {n:'01', label:'Seringues',   tone:'dark',  fn:figBox,      proj:'vision'},
+  'vision-map': {n:'01b', label:'Seringues',  tone:'paper', fn:figEnrich,   proj:'vision', sub:true},
+  'urg':        {n:'02', label:'Urgences CHU', tone:'iode', fn:figGantt,    proj:'urg'},
+  'urg-prev':   {n:'02b', label:'Urgences CHU', tone:'dark', fn:figPrevis,  proj:'urg', sub:true},
+  'bcn-roc':    {n:'03', label:'Airbnb BCN',  tone:'paper', fn:figRoc,      proj:'bcn'},
+  'bcn-top':    {n:'04', label:'Airbnb BCN',  tone:'dark',  fn:figTop200,   proj:'bcn'},
+  'orange':     {n:'05', label:'Orange',      tone:'iode',  fn:figPipeline, proj:'orange'},
+  'falcon':     {n:'06', label:'Falcon',      tone:'dark',  fn:figReg,      proj:'falcon'},
+  'esenca':     {n:'07', label:'ESENCA',      tone:'paper', fn:figStar,     proj:'esenca'},
+  'off':        {n:'08', label:'Open Food Facts', tone:'iode', fn:figOff,   proj:'but'},
+  'nosql':      {n:'09', label:'NoSQL',       tone:'dark',  fn:figNoSql,    proj:'but'},
+  'onto-kappa': {n:'10', label:'OntoThyroid', tone:'paper', fn:figKappa,    proj:'onto'}
 };
 const PROJECTS = {
+  vision: {figs:['vision','vision-map'], meta:'Master MIAS · équipe de 4 · 2026', title:'Détection de seringues',
+    sub:'Vision par ordinateur : trouver une seringue, son type et son contenu',
+    kpis:[['285','images, deux campagnes'],['0,825','mAP50-95 sur le test'],['46 / 54','images entièrement justes']],
+    bullets:[
+      'Un jeu de 285 images annotées (CVAT, Roboflow), découpé par série de prises de vue pour éviter les fuites entre apprentissage et test.',
+      'Ma partie, le modèle local : comparaison de YOLOv8n, YOLO11n et YOLO26n, puis étude des hyperparamètres, de l’augmentation et de la graine aléatoire, pour ne garder que les écarts qui dépassent le bruit.',
+      'Avec la seconde campagne d’images, la mAP50-95 passe de 0,747 à 0,825 sur le test et de 0,326 à 0,689 sur une scène inédite (23 images : une tendance, pas une valeur précise).',
+      'Chaîne complète (seringue trouvée, bon type, bonne couleur) : de 22 à 46 images justes sur 54. Des règles SWRL envoient les cas douteux en relecture humaine.'],
+    tags:['YOLO26n','Ultralytics','CVAT','Roboflow','Python','SWRL']},
+  urg: {figs:['urg','urg-prev'], meta:'Master MIAS · projet de groupe · 2026 – 2027, en cours', title:'Urgences du CHU de Lille',
+    sub:'Prévoir les arrivées, puis ordonnancer les patients',
+    kpis:[['336 074','passages analysés'],['6,5 %','d’erreur sur les arrivées par jour'],['−80 %','de retard dans le modèle, au mieux']],
+    bullets:[
+      'Audit et nettoyage de quatre ans de données réelles (juin 2016 à mai 2020), puis analyse de 13 indicateurs : attente, durée de séjour, gravité, saisonnalité…',
+      'Prévision des arrivées : une régression linéaire se trompe de 6,5 % par jour et fait mieux qu’une forêt aléatoire. Les durées de soins restent, elles, difficiles à prévoir.',
+      'Ordonnancement des patients dans les box : règles de priorité, puis recherche locale. Sur le lundi le plus fréquenté, le retard pondéré calculé par le modèle baisse jusqu’à 80 % par rapport à l’ordre d’arrivée.',
+      'Données sensibles : le texte libre a été supprimé et seuls des agrégats sont présentés ici. La suite du projet est prévue pour février 2027.'],
+    tags:['Python','Pandas','scikit-learn','Ordonnancement','Recherche locale','RGPD']},
   onto: {figs:['onto-kappa'], meta:'Master MIAS · équipe de 4 · 2026', title:'OntoThyroid',
     sub:'Ontologie médicale de la thyroïde et de ses pathologies',
     kpis:[['300+','classes en 11 branches'],['7 200','dossiers patients'],['0,98','Kappa du J48']],
@@ -1026,26 +1174,26 @@ const PROJECTS = {
       'Validation croisée groupée par hôte, audit des fuites de données, réseau de neurones en NumPy, analyse d’équité.'],
     tags:['HistGradientBoosting','Ridge','NumPy','Validation croisée groupée','Analyse d’équité']},
   orange: {figs:['orange'], meta:'Data Analyst · mission · 09/2025 – 12/2025', title:'Orange (B2B)',
-    sub:'Pipeline automatisé de données de prospection', kpis:[],
+    sub:'Pipeline automatisé de données de prospection', kpis:[['≈ 5 h','gagnées par semaine'],['≈ 10 000','prospects collectés'],['≈ 20 %','de doublons et d’erreurs éliminés']],
     bullets:[
-      'Développement d’un pipeline Python automatisé (API REST) pour collecter des données de prospection B2B.',
-      'Nettoyage, structuration et contrôle qualité des données avec Pandas, pour fiabiliser les jeux de données.',
-      'Traduction d’un besoin métier en une solution opérationnelle documentée, testée et mise en production.'],
-    tags:['Python','API REST','Pandas']},
+      'Conception d’un pipeline Python automatisé (API REST) pour l’équipe commerciale B2B, mis en production.',
+      'Nettoyage, structuration et contrôle qualité avec Pandas, pour des données utilisées au quotidien par l’équipe.',
+      'Échanges avec les utilisateurs pour affiner l’outil, puis documentation et passation pour un usage autonome.'],
+    tags:['Python','API REST','Pandas','SQL','Git']},
   esenca: {figs:['esenca'], meta:'Analyste BI · stage · 04/2024 – 06/2024', title:'ESENCA',
-    sub:'Tableaux de bord Power BI', kpis:[['3','tableaux de bord déployés']],
+    sub:'Tableaux de bord Power BI, groupe Novancens', kpis:[['3','tableaux de bord déployés'],['5','managers accompagnés'],['≈ 1 jour','gagné par mois']],
     bullets:[
-      'Conception et déploiement de 3 tableaux de bord Power BI (modélisation en étoile, mesures DAX).',
-      'Extraction et requêtage de plusieurs millions de lignes sur une base HFSQL (Hyperfile).',
-      'Recueil des besoins métier et traduction en indicateurs de pilotage actionnables.'],
-    tags:['Power BI','DAX','Modélisation en étoile','HFSQL']},
+      'Recueil des besoins de 5 managers et traduction en indicateurs de pilotage.',
+      'Conception et déploiement de 3 tableaux de bord Power BI (modélisation en étoile, mesures DAX), alimentés en SQL sur plusieurs millions de lignes d’une base HFSQL, à la place d’exports Excel manuels.',
+      'Accompagnement à la prise en main : présentation aux managers, explication de l’utilisation, améliorations d’après leurs retours.'],
+    tags:['Power BI','DAX','Power Query','SQL','HFSQL']},
   falcon: {figs:['falcon'], meta:'Data Analyst · stage · 03/2025 – 07/2025', title:'Falcon Marketing',
-    sub:'Données CRM et modèle prédictif', kpis:[],
+    sub:'Données CRM, KPI et modèle prédictif', kpis:[['≈ 10','KPI suivis'],['≈ ½ jour','gagné par mois'],['≈ 0,7','R² du modèle']],
     bullets:[
-      'Analyse de données CRM et construction d’indicateurs de performance et de tableaux de bord décisionnels.',
-      'Développement d’un modèle prédictif par régression à partir de données historiques.',
-      'Normalisation et contrôle qualité des données, puis restitution des résultats aux équipes métier via Power BI.'],
-    tags:['CRM','Régression','Power BI']},
+      'Analyse des données CRM et suivi d’une dizaine de KPI sous Power BI, avec des tableaux de bord ajustés aux retours des équipes.',
+      'Restitution et recommandations pour éclairer les décisions marketing ; modèle prédictif par régression sur données historiques.',
+      'Automatisation du reporting et des traitements de données avec VBA et Python.'],
+    tags:['CRM','Power BI','Python','scikit-learn','VBA']},
   but: {figs:['off','nosql'], meta:'BUT Science des données · 2022 – 2025', title:'Open Food Facts & NoSQL',
     sub:'Système décisionnel et bases NoSQL', kpis:[],
     bullets:[
@@ -1053,7 +1201,7 @@ const PROJECTS = {
       'Bases NoSQL : migration et modélisation de données dans MongoDB et Neo4j, collecte web automatisée.'],
     tags:['API','Nettoyage','MongoDB','Neo4j','Collecte web']}
 };
-const ORDER = ['bcn','orange','falcon','esenca','but','onto'];
+const ORDER = ['vision','urg','bcn','orange','falcon','esenca','but','onto'];
 
 /* ---------- chips ---------- */
 document.querySelectorAll('[data-chip]').forEach(el => {
@@ -1062,8 +1210,8 @@ document.querySelectorAll('[data-chip]').forEach(el => {
 
 /* ---------- ring cards ---------- */
 const ring = document.getElementById('ring');
-const rotsD = [-4, 5, -3, 6, -5, 3, -6, 4], rotsM = [-2.5, 2, 1.5, -2, -1.5, 2.5, 2, -2];
-Object.keys(FIGS).forEach((id, i) => {
+const rotsD = [-4, 5, -3, 6, -5, 3, -6, 4, -3, 5], rotsM = [-2.5, 2, 1.5, -2, -1.5, 2.5, 2, -2, 1.5, -2];
+Object.keys(FIGS).filter(id => !FIGS[id].sub).forEach((id, i) => {
   const f = FIGS[id], b = document.createElement('button');
   b.type = 'button'; b.className = 'card'; b.dataset.id = id;
   b.setAttribute('aria-label', 'Figure ' + f.n + ', ' + f.label + ' : ouvrir le dossier');
@@ -1075,7 +1223,7 @@ const cards = [...ring.querySelectorAll('.card')];
 const narrow = matchMedia('(max-width: 900px)');
 
 /* ---------- domain filter + tilt ---------- */
-const DOM = {'bcn-roc':['ml'],'bcn-top':['ml'],'orange':['eng'],'falcon':['ml','bi'],'esenca':['bi','db'],'off':['eng','ml'],'nosql':['db','eng'],'onto-kappa':['sante','ml']};
+const DOM = {'vision':['ml','sante'],'urg':['sante','ml'],'bcn-roc':['ml'],'bcn-top':['ml'],'orange':['eng'],'falcon':['ml','bi'],'esenca':['bi','db'],'off':['eng','ml'],'nosql':['db','eng'],'onto-kappa':['sante','ml']};
 const fchips = [...document.querySelectorAll('[data-filter]')];
 function applyFilter(f){
   fchips.forEach(c => c.setAttribute('aria-pressed', String(c.dataset.filter === f)));
@@ -1097,12 +1245,13 @@ function spread(){
   const d = Math.abs((r.top + r.height/2) - vh/2), t = Math.max(0, Math.min(1, 1 - d/(vh*.95)));
   return .84 + .16 * (1 - Math.pow(1 - t, 3));
 }
+const RING = [-90, -60, -20, 20, 60, 90, 120, 160, 200, 240];
 function layoutRing(){
   if (narrow.matches){ cards.forEach(c => { c.style.removeProperty('--tx'); c.style.removeProperty('--ty'); }); return; }
   const W = ring.clientWidth, H = ring.clientHeight, cw = cards[0].offsetWidth, ch = cards[0].offsetHeight;
   const rx = Math.min(W/2 - cw/2 - 8, 540), ry = Math.min(H/2 - ch/2 - 8, 310), s = spread();
   cards.forEach((c, i) => {
-    const a = (-90 + i*45) * Math.PI/180;
+    const a = RING[i % RING.length] * Math.PI/180;
     c.style.setProperty('--tx', f1(Math.cos(a)*rx*s) + 'px');
     c.style.setProperty('--ty', f1(Math.sin(a)*ry*s) + 'px');
   });
@@ -1110,7 +1259,7 @@ function layoutRing(){
 
 /* ---------- detail ---------- */
 const detail = document.getElementById('detail');
-let cur = 'bcn-roc';
+let cur = 'vision';
 function select(id){
   cur = id;
   const f = FIGS[id], p = PROJECTS[f.proj], idx = ORDER.indexOf(f.proj);
@@ -1517,6 +1666,164 @@ function segSingle(group, attr, cb){
   assign(); render();
 })();
 
+/* ---------- lab 03b: emergency scheduling ---------- */
+(function(){
+  const sv = document.getElementById('orSvg'); if (!sv) return;
+  const el = id => document.getElementById(id);
+  const CLS = [null, {n: 'grave', d: 15, w: 5, c: 'var(--warn)', t: '#fff'}, {n: 'modéré', d: 60, w: 2, c: 'var(--c2)', t: '#16191A'}, {n: 'léger', d: 120, w: 1, c: 'var(--c1)', t: '#fff'}];
+  const RULE = {
+    FIFO: ['Premier arrivé, premier servi', p => p.r],
+    SPT: ['Le soin le plus court d’abord', p => p.p],
+    EDD: ['La date limite la plus proche d’abord', p => p.r + p.d + p.p],
+    ST: ['La marge la plus faible d’abord', p => p.r + p.d]
+  };
+  const N = 24, boxI = el('orBox'), lsB = el('orLs');
+  let seed = 716288948, P = [], rule = 'FIFO', info = [];
+  function sample(){
+    let sd = seed; const rnd = () => (sd = (sd * 16807) % 2147483647) / 2147483647; for (let k = 0; k < 5; k++) rnd();
+    const ar = Array.from({length: N}, () => Math.round(480 * Math.pow(rnd(), .85))).sort((a, b) => a - b);
+    P = ar.map((r, i) => { const u = rnd(), k = u < .2 ? 1 : u < .6 ? 2 : 3, [a, b] = [[50, 120], [30, 90], [15, 45]][k - 1]; return {i, r, k, p: Math.round((a + (b - a)*rnd())/5)*5, d: CLS[k].d, w: CLS[k].w}; });
+  }
+  function list(key, m){
+    const free = Array(m).fill(0), seq = Array.from({length: m}, () => []), left = new Set(P);
+    while (left.size){
+      let b = 0; for (let j = 1; j < m; j++) if (free[j] < free[b]) b = j;
+      let t = Math.max(free[b], Math.min(...[...left].map(p => p.r)));
+      const ready = [...left].filter(p => p.r <= t).sort((x, y) => key(x) - key(y) || x.i - y.i), p = ready[0];
+      seq[b].push(p); free[b] = t + p.p; left.delete(p);
+    }
+    return seq;
+  }
+  const rowCost = row => { let t = 0, c = 0; for (const p of row){ const s = Math.max(t, p.r); c += p.w * Math.max(0, s - p.r - p.d); t = s + p.p; } return c; };
+  const cost = seq => seq.reduce((a, r) => a + rowCost(r), 0);
+  function descend(seq){
+    let S = seq.map(r => r.slice()), steps = 0;
+    for (; steps < 200; steps++){
+      const rc = S.map(rowCost); let best = -.5, mv = null;
+      for (let a = 0; a < S.length; a++) for (let i = 0; i < S[a].length; i++) for (let b = 0; b < S.length; b++){
+        for (let j = 0; j <= S[b].length; j++){
+          if (!(a === b && (j === i || j === i + 1))){           /* déplacer un patient */
+            const A = S[a].slice(), p = A.splice(i, 1)[0]; let dl;
+            if (a === b){ A.splice(j > i ? j - 1 : j, 0, p); dl = rowCost(A) - rc[a]; if (dl < best){ best = dl; mv = [[a, A]]; } }
+            else { const B = S[b].slice(); B.splice(j, 0, p); dl = rowCost(A) + rowCost(B) - rc[a] - rc[b]; if (dl < best){ best = dl; mv = [[a, A], [b, B]]; } }
+          }
+          if (j < S[b].length && (b > a || (b === a && j > i))){   /* échanger deux patients */
+            const A = S[a].slice(); let dl;
+            if (a === b){ [A[i], A[j]] = [A[j], A[i]]; dl = rowCost(A) - rc[a]; if (dl < best){ best = dl; mv = [[a, A]]; } }
+            else { const B = S[b].slice(); [A[i], B[j]] = [B[j], A[i]]; dl = rowCost(A) + rowCost(B) - rc[a] - rc[b]; if (dl < best){ best = dl; mv = [[a, A], [b, B]]; } }
+          }
+        }
+      }
+      if (!mv) break;
+      mv.forEach(([k, r]) => S[k] = r);
+    }
+    return [S, steps];
+  }
+  const hm = m => { const t = 480 + Math.round(m); return Math.floor(t/60) + NB + 'h' + NB + String(t % 60).padStart(2, '0'); };
+  const int = v => String(Math.round(v)).replace(/\B(?=(\d{3})+(?!\d))/g, NB);
+  function render(){
+    const m = Number(boxI.value), ls = lsB.getAttribute('aria-pressed') === 'true';
+    const ref = cost(list(RULE.FIFO[1], m)), start = list(RULE[rule][1], m), c0 = cost(start);
+    const [S, steps] = ls ? descend(start) : [start, 0], c = cost(S);
+    let end = 0, wait = 0, late1 = 0, n1 = 0; info = [];
+    const pos = S.map(row => { let t = 0; return row.map(p => { const s = Math.max(t, p.r); t = s + p.p; end = Math.max(end, t); const w = s - p.r, late = w > p.d; wait += w; if (p.k === 1){ n1++; if (late) late1++; } info[p.i] = {p, s, w, late}; return {p, s, late}; }); });
+    const L = 44, R = 394, T0 = 8, B = 226, span = Math.max(600, Math.ceil(end/60)*60), X = t => L + t/span*(R - L), rh = (B - T0)/m, bh = Math.min(34, rh - 8);
+    let g = '';
+    for (let h = 0; h <= span; h += span > 840 ? 180 : 120) g += `<line x1="${X(h).toFixed(1)}" y1="${T0}" x2="${X(h).toFixed(1)}" y2="${B}" style="stroke:var(--line)"/><text x="${X(h).toFixed(1)}" y="${B + 16}" text-anchor="${X(h) > 384 ? 'end' : 'middle'}" style="font:500 10px var(--mono);fill:var(--muted)">${(8 + h/60) % 24}${NB}h</text>`;
+    pos.forEach((row, b) => {
+      const y = T0 + b*rh + (rh - bh)/2;
+      g += `<text x="2" y="${(y + bh/2 + 3.5).toFixed(1)}" style="font:500 10px var(--mono);fill:var(--muted)">Box ${b + 1}</text>`;
+      row.forEach(({p, s, late}) => {
+        const x = X(s) + .6, w = Math.max(3, X(s + p.p) - X(s) - 1.2), k = CLS[p.k];
+        g += `<rect class="or-b" data-i="${p.i}" x="${x.toFixed(1)}" y="${y.toFixed(1)}" width="${w.toFixed(1)}" height="${bh.toFixed(1)}" rx="2.5" style="fill:${k.c};stroke:${late ? 'var(--ink)' : 'none'}" stroke-width="2"/>`;
+        if (w > 13) g += `<text x="${(x + w/2).toFixed(1)}" y="${(y + bh/2 + 3.5).toFixed(1)}" text-anchor="middle" pointer-events="none" style="font:500 9.5px var(--mono);fill:${k.t}">${p.i + 1}</text>`;
+      });
+    });
+    sv.innerHTML = g;
+    el('orBoxOut').textContent = m; el('orName').textContent = RULE[rule][0];
+    el('orCost').textContent = int(c) + NB + 'min';
+    const ev = ref ? (c - ref)/ref*100 : 0;
+    el('orVs').textContent = Math.abs(ev) < .5 ? '0' + NB + '%' : (ev < 0 ? '−' : '+') + int(Math.abs(ev)) + NB + '%';
+    el('orWait').textContent = int(wait/N) + NB + 'min';
+    el('orLate').textContent = late1 + ' / ' + n1;
+    let say;
+    if (ref === 0 && c === 0) say = `Avec ${m} box, personne ne dépasse son délai : l’ordre de passage ne compte que lorsque les box saturent.`;
+    else if (ls && steps) say = `La recherche locale part de la règle ${rule} et déplace ou échange des patients tant que le total baisse : ${steps} étape${steps > 1 ? 's' : ''}, de ${int(c0)} à ${int(c)} min de retard pondéré.`;
+    else if (ls) say = `La règle ${rule} est déjà un minimum local : aucun échange entre patients ne fait mieux.`;
+    else if (rule === 'FIFO') say = `Référence : on suit l’ordre d’arrivée, sans regarder la gravité. ${late1 ? `${late1} patient${late1 > 1 ? 's' : ''} grave${late1 > 1 ? 's' : ''} sur ${n1} attend${late1 > 1 ? 'ent' : ''} plus de 15 min.` : 'Essayez avec moins de box.'}`;
+    else if (c < ref) say = `Sur cette journée, ${rule} fait mieux que l’ordre d’arrivée. Changez de journée : aucune règle ne gagne partout.`;
+    else if (c > ref) say = `Sur cette journée, ${rule} fait moins bien que l’ordre d’arrivée. C’est l’un des constats du projet : aucune règle ne gagne partout.`;
+    else say = `Sur cette journée, ${rule} revient au même que l’ordre d’arrivée.`;
+    el('orSay').textContent = fr(say);
+  }
+  segSingle(el('orRule'), 'rule', v => { rule = v; render(); });
+  boxI.addEventListener('input', render);
+  lsB.addEventListener('click', () => { lsB.setAttribute('aria-pressed', String(lsB.getAttribute('aria-pressed') !== 'true')); render(); });
+  el('orNew').addEventListener('click', () => { seed = (seed * 48271 + 11) % 2147483647; sample(); render(); });
+  sv.addEventListener('pointermove', e => {
+    const b = e.target.closest('.or-b'); if (!b){ hideTip(); return; }
+    const {p, s, w, late} = info[Number(b.dataset.i)];
+    showTip(`<b>Patient ${p.i + 1} · ${CLS[p.k].n}</b><br>Arrivée ${hm(p.r)}, entrée en box ${hm(s)}<br>Attente ${w}${NB}min, délai cible ${p.d}${NB}min${late ? '<br>En retard' : ''}`, e.clientX, e.clientY);
+  });
+  sv.addEventListener('pointerleave', hideTip);
+  sample(); render();
+})();
+
+/* ---------- lab 04c: judging a bounding box ---------- */
+(function(){
+  const sv = document.getElementById('bxSvg'); if (!sv) return;
+  const el = id => document.getElementById(id);
+  const G = {x: 62, y: 87, w: 268, h: 108}, MIN = 24, VW = 400, VH = 260;
+  const PRE = {fit: {x: 67, y: 92, w: 262, h: 100}, big: {x: 38, y: 62, w: 322, h: 158}, off: {x: 104, y: 52, w: 262, h: 104}};
+  let B = {x: 38, y: 74, w: 262, h: 112}, act = null;
+  const num = v => v.toFixed(2).replace('.', ',');
+  sv.innerHTML = `<g style="--f-ink:var(--ink);--f-acc:var(--c2)" transform="translate(200 130) rotate(-18) scale(2.1)">${syringeArt('rgba(199,128,44,.55)')}</g>` +
+    `<rect id="bxI" style="fill:var(--c1);fill-opacity:.16"/>` +
+    `<rect x="${G.x}" y="${G.y}" width="${G.w}" height="${G.h}" style="fill:none;stroke:var(--ink)" stroke-width="1.6" stroke-dasharray="5 4"/>` +
+    `<rect id="bxB" data-h="move" style="fill:transparent;stroke:var(--c1);cursor:move;touch-action:none" stroke-width="2.4"/>` +
+    ['nw', 'ne', 'sw', 'se'].map(h => `<circle data-h="${h}" r="16" style="fill:transparent;cursor:${h === 'nw' || h === 'se' ? 'nwse' : 'nesw'}-resize;touch-action:none"/><circle data-v="${h}" r="5.5" pointer-events="none" style="fill:var(--paper-hi);stroke:var(--c1)" stroke-width="2.2"/>`).join('');
+  const TH = Array.from({length: 10}, (_, i) => .5 + i*.05);
+  el('bxTh').innerHTML = TH.map(t => `<i title="Seuil ${num(t)}"></i>`).join('');
+  const cells = [...el('bxTh').children];
+  function render(){
+    const b = el('bxB'), i = el('bxI');
+    for (const k of ['x', 'y']) b.setAttribute(k, B[k].toFixed(1)); b.setAttribute('width', B.w.toFixed(1)); b.setAttribute('height', B.h.toFixed(1));
+    const c = {nw: [B.x, B.y], ne: [B.x + B.w, B.y], sw: [B.x, B.y + B.h], se: [B.x + B.w, B.y + B.h]};
+    sv.querySelectorAll('[data-h]:not([data-h="move"]),[data-v]').forEach(o => { const q = c[o.dataset.h || o.dataset.v]; o.setAttribute('cx', q[0].toFixed(1)); o.setAttribute('cy', q[1].toFixed(1)); });
+    const ix = Math.max(B.x, G.x), iy = Math.max(B.y, G.y), iw = Math.max(0, Math.min(B.x + B.w, G.x + G.w) - ix), ih = Math.max(0, Math.min(B.y + B.h, G.y + G.h) - iy);
+    i.setAttribute('x', ix); i.setAttribute('y', iy); i.setAttribute('width', iw); i.setAttribute('height', ih);
+    const inter = iw*ih, iou = inter/(B.w*B.h + G.w*G.h - inter), n = TH.filter(t => iou >= t - 1e-9).length;
+    el('bxIou').textContent = num(iou); el('bx50').textContent = iou >= .5 ? 'Juste' : 'Fausse'; el('bxN').textContent = n + ' / 10'; el('bxOut').textContent = Math.round((1 - inter/(B.w*B.h))*100) + NB + '%';
+    cells.forEach((x, k) => x.classList.toggle('on', k < n));
+    el('bxSay').textContent = fr(iou < .5 ? 'La boîte recouvre trop mal la seringue : elle compte comme une fausse détection, même pour la mAP50.'
+      : n <= 5 ? `La mAP50 l’accepte sans réserve, mais elle ne passe que ${n} seuil${n > 1 ? 's' : ''} sur 10. Deux modèles à 0,98 de mAP50 peuvent donc être très différents.`
+      : n < 9 ? `Bonne boîte : ${n} seuils sur 10. C’est cette précision que mesure la mAP50-95, sur laquelle j’ai choisi le modèle du projet.`
+      : `Boîte presque parfaite : ${n} seuils sur 10.`);
+    sv.setAttribute('aria-label', `Seringue dessinée, sa vraie boîte en pointillés et la boîte prédite, que vous pouvez déplacer. IoU actuel : ${num(iou)}. Flèches pour déplacer, Maj + flèches pour redimensionner.`);
+  }
+  const clamp = () => { B.w = Math.max(MIN, Math.min(VW - 4, B.w)); B.h = Math.max(MIN, Math.min(VH - 4, B.h)); B.x = Math.max(2, Math.min(VW - 2 - B.w, B.x)); B.y = Math.max(2, Math.min(VH - 2 - B.h, B.y)); };
+  const pt = e => { const r = sv.getBoundingClientRect(); return [(e.clientX - r.left)*VW/r.width, (e.clientY - r.top)*VH/r.height]; };
+  sv.addEventListener('pointerdown', e => { const h = e.target.dataset && e.target.dataset.h; if (!h) return; act = {h, p: pt(e), b: {...B}}; try { sv.setPointerCapture(e.pointerId); } catch (_){} e.preventDefault(); sv.focus({preventScroll: true}); });
+  sv.addEventListener('pointermove', e => {
+    if (!act) return; const q = pt(e), dx = q[0] - act.p[0], dy = q[1] - act.p[1], o = act.b;
+    if (act.h === 'move'){ B = {...o, x: o.x + dx, y: o.y + dy}; clamp(); }
+    else {
+      let x1 = o.x, y1 = o.y, x2 = o.x + o.w, y2 = o.y + o.h; const cx = v => Math.max(2, Math.min(VW - 2, v)), cy = v => Math.max(2, Math.min(VH - 2, v));
+      if (act.h[1] === 'w') x1 = Math.min(cx(x1 + dx), x2 - MIN); else x2 = Math.max(cx(x2 + dx), x1 + MIN);
+      if (act.h[0] === 'n') y1 = Math.min(cy(y1 + dy), y2 - MIN); else y2 = Math.max(cy(y2 + dy), y1 + MIN);
+      B = {x: x1, y: y1, w: x2 - x1, h: y2 - y1};
+    }
+    render();
+  });
+  const stop = () => { act = null; }; sv.addEventListener('pointerup', stop); sv.addEventListener('pointercancel', stop);
+  sv.addEventListener('keydown', e => {
+    const d = {ArrowLeft: [-4, 0], ArrowRight: [4, 0], ArrowUp: [0, -4], ArrowDown: [0, 4]}[e.key]; if (!d) return; e.preventDefault();
+    if (e.shiftKey){ B.w += d[0]; B.h += d[1]; } else { B.x += d[0]; B.y += d[1]; } clamp(); render();
+  });
+  el('bxPre').addEventListener('click', e => { const b = e.target.closest('[data-pre]'); if (b){ B = {...PRE[b.dataset.pre]}; render(); } });
+  render();
+})();
+
 /* ---------- lab 05: BI dashboard ---------- */
 (function(){
   const root = document.getElementById('dash'); if (!root) return;
@@ -1603,22 +1910,27 @@ function segSingle(group, attr, cb){
 /* ---------- skills × projects matrix ---------- */
 (function(){
   const t = document.getElementById('mx'); if (!t) return;
-  const COLS = [['orange', 'Orange', 'orange'], ['falcon', 'Falcon', 'falcon'], ['esenca', 'ESENCA', 'esenca'], ['bcn', 'Airbnb BCN', 'bcn-roc'], ['off', 'Open Food Facts', 'off'], ['nosql', 'NoSQL', 'nosql'], ['onto', 'OntoThyroid', 'onto-kappa']];
+  const COLS = [['vision', 'Seringues', 'vision'], ['urg', 'Urgences CHU', 'urg'], ['orange', 'Orange', 'orange'], ['falcon', 'Falcon', 'falcon'], ['esenca', 'ESENCA', 'esenca'], ['bcn', 'Airbnb BCN', 'bcn-roc'], ['off', 'Open Food Facts', 'off'], ['nosql', 'NoSQL', 'nosql'], ['onto', 'OntoThyroid', 'onto-kappa']];
   const ROWS = [
-    ['Python', 'eng', {orange: 'Pipeline automatisé interrogeant une API REST', bcn: 'Modèles et réseau de neurones en NumPy', onto: 'Peuplement de l’ontologie via owlready2'}],
-    ['Pandas · NumPy', 'eng', {orange: 'Nettoyage et contrôle qualité avec Pandas', bcn: 'Réseau de neurones écrit en NumPy'}],
-    ['Nettoyage de données', 'eng', {orange: 'Nettoyage, structuration, contrôle qualité', falcon: 'Normalisation et contrôle qualité', off: 'Nettoyage sur plusieurs millions de lignes'}],
+    ['Python', 'eng', {vision: 'Entraînement et évaluation des modèles YOLO', urg: 'Analyse, prévision et ordonnancement', orange: 'Pipeline automatisé interrogeant une API REST', falcon: 'Automatisation des traitements de données', bcn: 'Modèles et réseau de neurones en NumPy', onto: 'Peuplement de l’ontologie via owlready2'}],
+    ['Pandas · NumPy', 'eng', {urg: 'Analyse de 336 074 passages', orange: 'Nettoyage et contrôle qualité avec Pandas', bcn: 'Réseau de neurones écrit en NumPy'}],
+    ['Nettoyage de données', 'eng', {urg: 'Audit et nettoyage de quatre ans de données', orange: 'Nettoyage, structuration, contrôle qualité', falcon: 'Normalisation et contrôle qualité', off: 'Nettoyage sur plusieurs millions de lignes'}],
     ['API & collecte web', 'eng', {orange: 'Collecte via API REST', off: 'Collecte via API', nosql: 'Collecte web automatisée'}],
-    ['scikit-learn', 'ml', {bcn: 'HistGradientBoosting, Ridge'}],
-    ['Régression', 'ml', {falcon: 'Modèle prédictif par régression', bcn: 'Régression des prix (Ridge, R² 0,60)'}],
-    ['Classification', 'ml', {bcn: 'Annonces sans licence (AUC 0,92)', onto: 'J48, Random Forest, Naive Bayes'}],
-    ['Validation & métriques', 'ml', {bcn: 'Validation croisée groupée par hôte, audit des fuites', onto: 'Validation croisée 10 plis, Kappa 0,98'}],
+    ['Vision par ordinateur', 'ml', {vision: 'Détection d’objets avec YOLO26n, comparé à Roboflow'}],
+    ['scikit-learn', 'ml', {urg: 'Régression linéaire et forêt aléatoire', falcon: 'Modèle prédictif par régression', bcn: 'HistGradientBoosting, Ridge'}],
+    ['Régression', 'ml', {urg: 'Arrivées par jour (6,5 % d’erreur)', falcon: 'Modèle prédictif (R² ≈ 0,7)', bcn: 'Régression des prix (Ridge, R² 0,60)'}],
+    ['Classification', 'ml', {vision: 'Type de seringue : 20 ou 60 mL', bcn: 'Annonces sans licence (AUC 0,92)', onto: 'J48, Random Forest, Naive Bayes'}],
+    ['Validation & métriques', 'ml', {vision: 'Découpage par série, effet de la graine aléatoire', urg: 'Apprentissage 2016-2019, test 2019-2020', bcn: 'Validation croisée groupée par hôte, audit des fuites', onto: 'Validation croisée 10 plis, Kappa 0,98'}],
+    ['Optimisation', 'ml', {urg: 'Règles de priorité et recherche locale'}],
     ['Weka', 'ml', {onto: 'Fouille de données : J48 à 99,7 % d’exactitude'}],
-    ['Power BI', 'bi', {falcon: 'Restitution des résultats aux équipes métier', esenca: '3 tableaux de bord déployés'}],
+    ['Power BI', 'bi', {falcon: 'Une dizaine de KPI suivis', esenca: '3 tableaux de bord déployés'}],
     ['DAX · modèle en étoile', 'bi', {esenca: 'Mesures DAX et modélisation en étoile'}],
-    ['SQL (HFSQL)', 'db', {esenca: 'Requêtage de plusieurs millions de lignes'}],
+    ['VBA', 'bi', {falcon: 'Automatisation du reporting'}],
+    ['Accompagnement métier', 'bi', {orange: 'Échanges, documentation et passation', falcon: 'Restitution et recommandations', esenca: 'Prise en main et retours de 5 managers'}],
+    ['SQL', 'db', {orange: 'Données de prospection', esenca: 'Requêtage de plusieurs millions de lignes (HFSQL)'}],
     ['MongoDB · Neo4j', 'db', {nosql: 'Migration et modélisation de données'}],
-    ['Protégé · OWL · SWRL', 'sante', {onto: '300+ classes, règles SWRL, requêtes SPARQL'}]
+    ['Données de santé', 'sante', {vision: 'Images de seringues, contexte de soins', urg: 'Passages aux urgences, seuls des agrégats sont publiés', onto: '7 200 dossiers patients'}],
+    ['Protégé · OWL · SWRL', 'sante', {vision: 'Règles SWRL pour signaler les cas douteux', onto: '300+ classes, règles SWRL, requêtes SPARQL'}]
   ];
   let html = `<thead><tr><th scope="col" class="mx-corner">Compétence</th>${COLS.map((c, j) => `<th scope="col"><button type="button" class="mx-col" data-j="${j}" data-fig="${c[2]}" aria-label="Ouvrir le dossier ${esc(c[1])}">${esc(c[1])}</button></th>`).join('')}<th scope="col" class="mx-n">Projets</th></tr></thead><tbody>`;
   ROWS.forEach(([name, cat, ev], i) => {
@@ -1708,14 +2020,14 @@ updatePill();
   const ctx = cv.getContext('2d');
   const NODES = [['ds','Data science',0],
     ['eng','Data engineering',1],['ml','Machine learning',1],['bi','BI & dataviz',1],['db','Bases de données',1],['sante','IA en santé',1],
-    ['py','Python',2],['pandas','Pandas',2],['api','API REST',2],['skl','scikit-learn',2],['gb','Gradient Boosting',2],['dl','Deep learning',2],
+    ['py','Python',2],['pandas','Pandas',2],['api','API REST',2],['skl','scikit-learn',2],['gb','Gradient Boosting',2],['dl','Deep learning',2],['vis','Vision',2],
     ['pbi','Power BI',2],['dax','DAX',2],['sql','SQL',2],['mongo','MongoDB',2],['neo','Neo4j',2],['onto','Ontologies',2],['clin','Données cliniques',2],
-    ['orange','Orange',3],['falcon','Falcon',3],['esenca','ESENCA',3],['bcn','Airbnb BCN',3],['off','Open Food Facts',3],['ontothy','OntoThyroid',3]];
+    ['orange','Orange',3],['falcon','Falcon',3],['esenca','ESENCA',3],['bcn','Airbnb BCN',3],['off','Open Food Facts',3],['ontothy','OntoThyroid',3],['vision','Seringues',3],['urg','Urgences CHU',3]];
   const EDGES = [['ds','eng'],['ds','ml'],['ds','bi'],['ds','db'],['ds','sante'],
-    ['eng','py'],['eng','pandas'],['eng','api'],['ml','skl'],['ml','gb'],['ml','dl'],['bi','pbi'],['bi','dax'],['db','sql'],['db','mongo'],['db','neo'],['sante','onto'],['sante','clin'],
-    ['orange','api'],['orange','pandas'],['falcon','ml'],['falcon','pbi'],['esenca','pbi'],['esenca','sql'],['bcn','gb'],['bcn','skl'],['off','api'],['off','mongo'],['ontothy','onto'],['ontothy','clin']];
-  const PARENT = {eng:'ds',ml:'ds',bi:'ds',db:'ds',sante:'ds',py:'eng',pandas:'eng',api:'eng',skl:'ml',gb:'ml',dl:'ml',pbi:'bi',dax:'bi',sql:'db',mongo:'db',neo:'db',onto:'sante',clin:'sante',
-    orange:'eng',falcon:'ml',bcn:'ml',esenca:'bi',off:'db',ontothy:'sante'};
+    ['eng','py'],['eng','pandas'],['eng','api'],['ml','skl'],['ml','gb'],['ml','dl'],['ml','vis'],['bi','pbi'],['bi','dax'],['db','sql'],['db','mongo'],['db','neo'],['sante','onto'],['sante','clin'],
+    ['orange','api'],['orange','pandas'],['falcon','ml'],['falcon','pbi'],['esenca','pbi'],['esenca','sql'],['bcn','gb'],['bcn','skl'],['off','api'],['off','mongo'],['ontothy','onto'],['ontothy','clin'],['vision','vis'],['vision','sante'],['urg','clin'],['urg','skl']];
+  const PARENT = {eng:'ds',ml:'ds',bi:'ds',db:'ds',sante:'ds',py:'eng',pandas:'eng',api:'eng',skl:'ml',gb:'ml',dl:'ml',vis:'ml',pbi:'bi',dax:'bi',sql:'db',mongo:'db',neo:'db',onto:'sante',clin:'sante',
+    orange:'eng',falcon:'ml',bcn:'ml',esenca:'bi',off:'db',ontothy:'sante',vision:'sante',urg:'sante'};
   let W = 0, H = 0, dpr = 1, sc = 1, drag = null, hover = null, running = false, settleFrames = 0, visible = true, pattern = null;
   let seed = 11; const rnd = () => (seed = (seed * 16807) % 2147483647) / 2147483647;
   const nodes = NODES.map(n => ({id: n[0], label: n[1], lvl: n[2], x: 0, y: 0, vx: 0, vy: 0, fx: 0, fy: 0, ph: rnd() * 6.28}));
@@ -1827,7 +2139,7 @@ updatePill();
     requestAnimationFrame(loop);
   }
   function kick(){ settleFrames = 0; if (!running){ running = true; requestAnimationFrame(loop); } }
-  const PROJ_FIG = {orange:'orange', falcon:'falcon', esenca:'esenca', bcn:'bcn-roc', off:'off', ontothy:'onto-kappa'};
+  const PROJ_FIG = {orange:'orange', falcon:'falcon', esenca:'esenca', bcn:'bcn-roc', off:'off', ontothy:'onto-kappa', vision:'vision', urg:'urg'};
   const DOMS = ['eng', 'ml', 'bi', 'db', 'sante'];
   let downAt = null;
   const badge = n => !n ? 'Déplacer' : (PROJ_FIG[n.id] ? 'Ouvrir' : 'Filtrer');
